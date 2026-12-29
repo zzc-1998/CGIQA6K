@@ -44,7 +44,7 @@ If you use the CGIQA-6k database or find our work useful, please cite our paper:
 
 ## Contact
 
-For any queries or feedback, please reach out to [zzc1998@sjtu.edu.cn].
+For any queries or feedback, please reach out to [orangendazhang@gmail.com].
 
 
 
